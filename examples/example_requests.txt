@@ -1,0 +1,10 @@
+# Control commands
+{"type":"control","command":"PING"}
+{"type":"control","command":"STATUS"}
+{"type":"control","command":"SHUTDOWN"}
+
+# Simulation requests
+{"type":"simulate","aircraft_icao":"C152","rho":1.225,"thrust_N":2000.0,"alpha_deg":5.0,"dt":0.01,"total_time":5.0,"initial_state":{"x":0.0,"z":0.0,"vx":60.0,"vz":0.0}}
+
+{"type":"simulate","aircraft_icao":"B738","rho":1.225,"thrust_N":100000.0,"alpha_deg":3.0,"dt":0.01,"total_time":10.0,"initial_state":{"x":0.0,"z":0.0,"vx":200.0,"vz":0.0}}
+

@@ -1,0 +1,43 @@
+{
+  "socket_path": "/tmp/lift_daemon.sock",
+  "time_step": 0.01,
+  "default_simulation_time": 10.0,
+  "logging": {
+    "level": "info"
+  },
+  "aircraft": {
+    "C152": {
+      "mass_kg": 757.0,
+      "wing_area_m2": 14.9,
+      "cl_alpha_table": [
+        { "alpha_deg": -4.0, "cl": -0.3 },
+        { "alpha_deg": 0.0,  "cl": 0.0 },
+        { "alpha_deg": 4.0,  "cl": 0.4 },
+        { "alpha_deg": 8.0,  "cl": 0.8 },
+        { "alpha_deg": 12.0, "cl": 1.1 },
+        { "alpha_deg": 16.0, "cl": 1.2 }
+      ],
+      "cd_polar": {
+        "cd0": 0.025,
+        "k": 0.045
+      }
+    },
+    "B738": {
+      "mass_kg": 65000.0,
+      "wing_area_m2": 124.6,
+      "cl_alpha_table": [
+        { "alpha_deg": -3.0, "cl": -0.4 },
+        { "alpha_deg": 0.0,  "cl": 0.0 },
+        { "alpha_deg": 3.0,  "cl": 0.4 },
+        { "alpha_deg": 6.0,  "cl": 0.8 },
+        { "alpha_deg": 9.0,  "cl": 1.1 },
+        { "alpha_deg": 12.0, "cl": 1.3 }
+      ],
+      "cd_polar": {
+        "cd0": 0.02,
+        "k": 0.04
+      }
+    }
+  }
+}
+
